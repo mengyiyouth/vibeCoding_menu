@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eat What Preview</title>
+  <style>
+    :root {
+      --bg: #f6f7f2;
+      --panel: #ffffff;
+      --ink: #1f2520;
+      --muted: #69706b;
+      --line: #e0e5dc;
+      --green: #2f7d5a;
+      --red: #bd4b42;
+      --yellow: #f2bd4b;
+      --blue: #4d76a1;
+      --shadow: 0 18px 45px rgba(31, 37, 32, .12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 20% 0%, rgba(242, 189, 75, .18), transparent 28rem),
+        linear-gradient(180deg, #fbfbf7 0%, var(--bg) 46%, #eef3ec 100%);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+    }
+
+    button, input, textarea {
+      font: inherit;
+    }
+
+    .stage {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+    }
+
+    .phone {
+      width: min(420px, 100%);
+      height: min(880px, calc(100vh - 56px));
+      min-height: 720px;
+      background: #f9faf6;
+      border: 10px solid #202420;
+      border-radius: 38px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: grid;
+      grid-template-rows: 1fr 74px;
+    }
+
+    main {
+      overflow: auto;
+      padding: 18px 18px 28px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: -18px;
+      z-index: 2;
+      padding: 18px 0 14px;
+      background: rgba(249, 250, 246, .92);
+      backdrop-filter: blur(16px);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+
+    .subtle {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+      margin-top: 14px;
+      box-shadow: 0 8px 22px rgba(31, 37, 32, .06);
+    }
+
+    .hero-card {
+      background: linear-gradient(135deg, #ffffff, #eef6ee);
+      border-color: #d9e7d9;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .dish {
+      display: grid;
+      grid-template-columns: 38px 1fr auto;
+      gap: 12px;
+      align-items: center;
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .dish:first-of-type {
+      border-top: 0;
+    }
+
+    .badge {
+      display: inline-grid;
+      place-items: center;
+      min-width: 46px;
+      height: 26px;
+      border-radius: 999px;
+      padding: 0 10px;
+      background: rgba(47, 125, 90, .12);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      color: white;
+      background: var(--green);
+      font-weight: 800;
+    }
+
+    .icon.red {
+      background: var(--red);
+    }
+
+    .icon.yellow {
+      background: var(--yellow);
+      color: #4b3511;
+    }
+
+    .icon.blue {
+      background: var(--blue);
+    }
+
+    .dish-title {
+      font-weight: 760;
+      margin-bottom: 3px;
+    }
+
+    .dish-meta {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .action {
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 8px;
+      padding: 13px 12px;
+      text-align: left;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .action strong {
+      display: block;
+      margin-top: 8px;
+    }
+
+    .search {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px 14px;
+      background: white;
+      margin: 8px 0 10px;
+    }
+
+    .filters {
+      display: flex;
+      gap: 8px;
+      overflow: auto;
+      padding-bottom: 4px;
+    }
+
+    .chip {
+      border: 1px solid var(--line);
+      background: white;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 8px 12px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .chip.active {
+      color: white;
+      background: var(--green);
+      border-color: var(--green);
+    }
+
+    .calendar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .calendar-btn {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--line);
+      background: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      text-align: center;
+    }
+
+    .weekday {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 0;
+    }
+
+    .day {
+      position: relative;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      background: transparent;
+      min-height: 44px;
+      cursor: pointer;
+    }
+
+    .day.active {
+      background: var(--green);
+      color: white;
+    }
+
+    .day.has::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 6px;
+      width: 5px;
+      height: 5px;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .editor {
+      display: grid;
+      gap: 10px;
+    }
+
+    .select-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 0;
+      border-top: 1px solid var(--line);
+      cursor: pointer;
+    }
+
+    .select-row:first-child {
+      border-top: 0;
+    }
+
+    .check {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid var(--line);
+      display: grid;
+      place-items: center;
+      color: white;
+      flex: 0 0 auto;
+    }
+
+    .selected .check {
+      border-color: var(--green);
+      background: var(--green);
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 86px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      resize: none;
+      background: white;
+    }
+
+    .primary {
+      border: 0;
+      background: var(--green);
+      color: white;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-weight: 760;
+      cursor: pointer;
+    }
+
+    nav {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      padding: 8px 12px 12px;
+      border-top: 1px solid var(--line);
+      background: rgba(255, 255, 255, .94);
+    }
+
+    nav button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      border-radius: 8px;
+      padding: 8px 2px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    nav button.active {
+      color: var(--green);
+      background: rgba(47, 125, 90, .1);
+      font-weight: 800;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 480px) {
+      .stage {
+        padding: 0;
+      }
+
+      .phone {
+        width: 100%;
+        height: 100vh;
+        min-height: 100vh;
+        border: 0;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="phone">
+      <main>
+        <section id="home" class="screen">
+          <div class="topbar">
+            <h1>今天吃什么</h1>
+            <div class="subtle" id="todayText"></div>
+          </div>
+
+          <div class="card hero-card">
+            <div class="row">
+              <h2>今日菜单</h2>
+              <span class="badge">已安排</span>
+            </div>
+            <div id="todayDishes"></div>
+            <div class="subtle" id="todayNote"></div>
+          </div>
+
+          <div class="actions">
+            <button class="action" data-tab="dishes">＋<strong>新增菜品</strong></button>
+            <button class="action" data-tab="calendar">⌁<strong>今天选菜</strong></button>
+          </div>
+
+          <div class="card">
+            <h2>接下来几天</h2>
+            <div id="upcoming"></div>
+          </div>
+        </section>
+
+        <section id="dishes" class="screen hidden">
+          <div class="topbar">
+            <h1>菜品库</h1>
+            <input class="search" id="search" placeholder="搜索菜名">
+            <div class="filters" id="filters"></div>
+          </div>
+          <div class="card" id="dishList"></div>
+        </section>
+
+        <section id="calendar" class="screen hidden">
+          <div class="topbar">
+            <h1>日历</h1>
+            <div class="subtle">按日期选择每天想吃的菜</div>
+          </div>
+          <div class="card">
+            <div class="calendar-head">
+              <button class="calendar-btn" id="prevMonth">‹</button>
+              <h2 id="monthTitle"></h2>
+              <button class="calendar-btn" id="nextMonth">›</button>
+            </div>
+            <div class="grid" id="calendarGrid"></div>
+          </div>
+          <div class="card">
+            <div class="row">
+              <h2 id="selectedTitle"></h2>
+              <button class="primary" id="savePlan">保存</button>
+            </div>
+            <div class="editor" id="editor"></div>
+            <textarea id="note"></textarea>
+          </div>
+        </section>
+
+        <section id="settings" class="screen hidden">
+          <div class="topbar">
+            <h1>设置</h1>
+            <div class="subtle">本地预览版</div>
+          </div>
+          <div class="card">
+            <div class="dish"><div class="icon blue">i</div><div><div class="dish-title">Eat What</div><div class="dish-meta">SwiftUI App 预览</div></div><span class="badge">0.1</span></div>
+            <div class="dish"><div class="icon yellow">☼</div><div><div class="dish-title">数据模式</div><div class="dish-meta">本地保存，后续可接 iCloud</div></div></div>
+          </div>
+        </section>
+      </main>
+
+      <nav>
+        <button class="active" data-tab="home">首页</button>
+        <button data-tab="dishes">菜品库</button>
+        <button data-tab="calendar">日历</button>
+        <button data-tab="settings">设置</button>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    const dishes = [
+      { id: "egg", name: "番茄炒蛋", category: "素菜", note: "少油一点", favorite: true, color: "" },
+      { id: "rib", name: "红烧排骨", category: "荤菜", note: "提前焯水", favorite: true, color: "red" },
+      { id: "broccoli", name: "清炒西兰花", category: "素菜", note: "蒜末提香", favorite: false, color: "" },
+      { id: "soup", name: "紫菜蛋花汤", category: "汤", note: "出锅撒葱花", favorite: false, color: "blue" },
+      { id: "rice", name: "扬州炒饭", category: "主食", note: "米饭提前冷藏", favorite: false, color: "yellow" },
+      { id: "cucumber", name: "凉拌黄瓜", category: "凉菜", note: "加蒜，微辣", favorite: false, color: "" }
+    ];
+
+    const today = new Date();
+    const oneDay = 86400000;
+    const key = date => date.toISOString().slice(0, 10);
+    const plans = {
+      [key(today)]: { dishIds: ["egg", "soup"], note: "今天简单一点" },
+      [key(new Date(today.getTime() + oneDay))]: { dishIds: ["rib", "broccoli"], note: "老婆想吃肉" },
+      [key(new Date(today.getTime() + oneDay * 2))]: { dishIds: ["rice", "cucumber"], note: "周末轻松餐" }
+    };
+
+    let currentTab = "home";
+    let monthAnchor = new Date(today.getFullYear(), today.getMonth(), 1);
+    let selectedDate = new Date(today);
+    let selectedDishIds = new Set(plans[key(selectedDate)]?.dishIds || []);
+    let activeFilter = "全部";
+
+    const fmt = new Intl.DateTimeFormat("zh-CN", { month: "long", day: "numeric", weekday: "long" });
+    const monthFmt = new Intl.DateTimeFormat("zh-CN", { year: "numeric", month: "long" });
+
+    function dishById(id) {
+      return dishes.find(dish => dish.id === id);
+    }
+
+    function dishMarkup(dish) {
+      return `
+        <div class="dish">
+          <div class="icon ${dish.color}">${dish.name.slice(0, 1)}</div>
+          <div>
+            <div class="dish-title">${dish.name}${dish.favorite ? " · 常做" : ""}</div>
+            <div class="dish-meta">${dish.category} · ${dish.note}</div>
+          </div>
+          <span class="badge">${dish.category}</span>
+        </div>
+      `;
+    }
+
+    function renderHome() {
+      document.getElementById("todayText").textContent = fmt.format(today);
+      const todayPlan = plans[key(today)];
+      const todayDishes = (todayPlan?.dishIds || []).map(dishById).filter(Boolean);
+      document.getElementById("todayDishes").innerHTML = todayDishes.map(dishMarkup).join("");
+      document.getElementById("todayNote").textContent = todayPlan?.note || "";
+      const rows = [];
+      for (let offset = 0; offset < 5; offset += 1) {
+        const date = new Date(today.getTime() + oneDay * offset);
+        const plan = plans[key(date)];
+        if (!plan) continue;
+        const names = plan.dishIds.map(dishById).filter(Boolean).map(dish => dish.name).join("、");
+        rows.push(`<div class="dish"><div class="icon blue">${date.getDate()}</div><div><div class="dish-title">${fmt.format(date)}</div><div class="dish-meta">${names}</div></div><span class="badge">${plan.dishIds.length} 道</span></div>`);
+      }
+      document.getElementById("upcoming").innerHTML = rows.join("");
+    }
+
+    function renderDishes() {
+      const filters = ["全部", ...new Set(dishes.map(dish => dish.category))];
+      document.getElementById("filters").innerHTML = filters.map(filter => `<button class="chip ${filter === activeFilter ? "active" : ""}" data-filter="${filter}">${filter}</button>`).join("");
+      const query = document.getElementById("search").value.trim();
+      const filtered = dishes.filter(dish => {
+        const categoryOk = activeFilter === "全部" || dish.category === activeFilter;
+        const searchOk = !query || dish.name.includes(query) || dish.note.includes(query);
+        return categoryOk && searchOk;
+      });
+      document.getElementById("dishList").innerHTML = filtered.map(dishMarkup).join("");
+    }
+
+    function renderCalendar() {
+      document.getElementById("monthTitle").textContent = monthFmt.format(monthAnchor);
+      document.getElementById("selectedTitle").textContent = fmt.format(selectedDate);
+      document.getElementById("note").value = plans[key(selectedDate)]?.note || "";
+
+      const grid = document.getElementById("calendarGrid");
+      const weekdays = ["日", "一", "二", "三", "四", "五", "六"];
+      const first = new Date(monthAnchor.getFullYear(), monthAnchor.getMonth(), 1);
+      const daysInMonth = new Date(monthAnchor.getFullYear(), monthAnchor.getMonth() + 1, 0).getDate();
+      const cells = weekdays.map(day => `<div class="weekday">${day}</div>`);
+      for (let i = 0; i < first.getDay(); i += 1) cells.push("<div></div>");
+      for (let day = 1; day <= daysInMonth; day += 1) {
+        const date = new Date(monthAnchor.getFullYear(), monthAnchor.getMonth(), day);
+        const isActive = key(date) === key(selectedDate);
+        const hasPlan = Boolean(plans[key(date)]);
+        cells.push(`<button class="day ${isActive ? "active" : ""} ${hasPlan ? "has" : ""}" data-date="${key(date)}">${day}</button>`);
+      }
+      grid.innerHTML = cells.join("");
+
+      selectedDishIds = new Set(plans[key(selectedDate)]?.dishIds || []);
+      document.getElementById("editor").innerHTML = dishes.map(dish => `
+        <div class="select-row ${selectedDishIds.has(dish.id) ? "selected" : ""}" data-dish="${dish.id}">
+          <div>
+            <div class="dish-title">${dish.name}</div>
+            <div class="dish-meta">${dish.category} · ${dish.note}</div>
+          </div>
+          <div class="check">${selectedDishIds.has(dish.id) ? "✓" : ""}</div>
+        </div>
+      `).join("");
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll(".screen").forEach(screen => screen.classList.toggle("hidden", screen.id !== tab));
+      document.querySelectorAll("nav button").forEach(button => button.classList.toggle("active", button.dataset.tab === tab));
+      render();
+    }
+
+    function render() {
+      renderHome();
+      renderDishes();
+      renderCalendar();
+    }
+
+    document.addEventListener("click", event => {
+      const tab = event.target.closest("[data-tab]")?.dataset.tab;
+      if (tab) switchTab(tab);
+
+      const filter = event.target.closest("[data-filter]")?.dataset.filter;
+      if (filter) {
+        activeFilter = filter;
+        renderDishes();
+      }
+
+      const dateKey = event.target.closest("[data-date]")?.dataset.date;
+      if (dateKey) {
+        selectedDate = new Date(dateKey + "T12:00:00");
+        renderCalendar();
+      }
+
+      const dishId = event.target.closest("[data-dish]")?.dataset.dish;
+      if (dishId) {
+        selectedDishIds.has(dishId) ? selectedDishIds.delete(dishId) : selectedDishIds.add(dishId);
+        document.querySelector(`[data-dish="${dishId}"]`).classList.toggle("selected");
+        document.querySelector(`[data-dish="${dishId}"] .check`).textContent = selectedDishIds.has(dishId) ? "✓" : "";
+      }
+    });
+
+    document.getElementById("search").addEventListener("input", renderDishes);
+    document.getElementById("prevMonth").addEventListener("click", () => {
+      monthAnchor = new Date(monthAnchor.getFullYear(), monthAnchor.getMonth() - 1, 1);
+      renderCalendar();
+    });
+    document.getElementById("nextMonth").addEventListener("click", () => {
+      monthAnchor = new Date(monthAnchor.getFullYear(), monthAnchor.getMonth() + 1, 1);
+      renderCalendar();
+    });
+    document.getElementById("savePlan").addEventListener("click", () => {
+      plans[key(selectedDate)] = {
+        dishIds: Array.from(selectedDishIds),
+        note: document.getElementById("note").value.trim()
+      };
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>

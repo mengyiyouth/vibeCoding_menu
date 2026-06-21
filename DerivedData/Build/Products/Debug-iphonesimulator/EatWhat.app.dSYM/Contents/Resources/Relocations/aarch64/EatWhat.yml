@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Products/Debug-iphonesimulator/EatWhat.app/EatWhat'
+relocations:     []
+...

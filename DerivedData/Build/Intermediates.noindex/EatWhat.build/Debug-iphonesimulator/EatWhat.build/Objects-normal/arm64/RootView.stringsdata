@@ -1,0 +1,40 @@
+{
+  "source": "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/RootView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "首页",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 13
+        }
+      },
+      {
+        "comment": "",
+        "key": "菜品库",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 20
+        }
+      },
+      {
+        "comment": "",
+        "key": "菜单",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "设置",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 34
+        }
+      }
+    ]
+  },
+  "version": 1
+}

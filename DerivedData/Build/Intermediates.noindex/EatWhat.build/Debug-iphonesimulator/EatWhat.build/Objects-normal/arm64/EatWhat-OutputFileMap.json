@@ -1,0 +1,178 @@
+{
+  "" : {
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhat-master.dia",
+    "emit-module-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhat-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhat-master-emit-module.dia",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhat-master.swiftdeps"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/EatWhatApp.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhatApp.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhatApp.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhatApp.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhatApp.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhatApp.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhatApp.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhatApp.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/EatWhatApp~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/AppSnapshot.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppSnapshot.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppSnapshot.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppSnapshot.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppSnapshot.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppSnapshot.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppSnapshot.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppSnapshot.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppSnapshot~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/Dish.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/Dish.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/Dish.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/Dish.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/Dish.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/Dish.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/Dish.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/Dish.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/Dish~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/DishCategory.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishCategory.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishCategory.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishCategory.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishCategory.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishCategory.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishCategory.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishCategory.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishCategory~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/MealPlan.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/MealPlan.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/MealPlan.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/MealPlan.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/MealPlan.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/MealPlan.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/MealPlan.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/MealPlan.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/MealPlan~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/SupabaseConfig.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseConfig.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseConfig.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseConfig.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseConfig.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseConfig.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseConfig.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseConfig.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseConfig~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Services/SupabaseSyncService.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseSyncService.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseSyncService.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseSyncService.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseSyncService.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseSyncService.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseSyncService.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseSyncService.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SupabaseSyncService~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Store/AppStore.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppStore.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppStore.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppStore.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppStore.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppStore.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppStore.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppStore.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/AppStore~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Utilities/DateHelpers.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DateHelpers.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DateHelpers.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DateHelpers.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DateHelpers.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DateHelpers.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DateHelpers.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DateHelpers.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DateHelpers~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/CalendarHubView.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/CalendarHubView.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/CalendarHubView.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/CalendarHubView.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/CalendarHubView.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/CalendarHubView.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/CalendarHubView.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/CalendarHubView.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/CalendarHubView~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/DayPlanEditorView.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DayPlanEditorView.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DayPlanEditorView.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DayPlanEditorView.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DayPlanEditorView.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DayPlanEditorView.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DayPlanEditorView.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DayPlanEditorView.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DayPlanEditorView~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/DishEditorView.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishEditorView.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishEditorView.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishEditorView.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishEditorView.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishEditorView.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishEditorView.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishEditorView.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishEditorView~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/DishLibraryView.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishLibraryView.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishLibraryView.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishLibraryView.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishLibraryView.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishLibraryView.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishLibraryView.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishLibraryView.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/DishLibraryView~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/HomeView.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/HomeView.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/HomeView.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/HomeView.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/RootView.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/RootView.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/RootView.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/RootView.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/RootView.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/RootView.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/RootView.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/RootView.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/RootView~partial.swiftmodule"
+  },
+  "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/SettingsView.swift" : {
+    "const-values" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  }
+}

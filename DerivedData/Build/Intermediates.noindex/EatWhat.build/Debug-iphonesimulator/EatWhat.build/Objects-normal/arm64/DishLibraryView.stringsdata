@@ -1,0 +1,96 @@
+{
+  "source": "/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/DishLibraryView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "搜索菜名",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "菜品库",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "删除分类？",
+        "location": {
+          "startingColumn": 16,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "分类",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 14
+        }
+      },
+      {
+        "comment": "",
+        "key": "菜品",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 18
+        }
+      },
+      {
+        "comment": "",
+        "key": "删除",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "取消常做",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "常做",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "取消",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "删除",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "删除%@",
+        "location": {
+          "startingColumn": 37,
+          "startingLine": 142
+        }
+      }
+    ]
+  },
+  "version": 1
+}

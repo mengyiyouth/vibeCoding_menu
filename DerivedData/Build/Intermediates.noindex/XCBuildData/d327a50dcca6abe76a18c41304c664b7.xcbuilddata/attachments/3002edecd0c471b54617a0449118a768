@@ -1,0 +1,17 @@
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/EatWhatApp.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/AppSnapshot.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/Dish.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/DishCategory.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/MealPlan.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Store/AppStore.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Utilities/DateHelpers.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/CalendarHubView.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/DayPlanEditorView.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/DishEditorView.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/DishLibraryView.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/HomeView.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/RootView.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Views/SettingsView.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Models/SupabaseConfig.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/EatWhatApp/Services/SupabaseSyncService.swift
+/Users/mengyiyouth/VsCodeProjects/eat_what/DerivedData/Build/Intermediates.noindex/EatWhat.build/Debug-iphonesimulator/EatWhat.build/DerivedSources/GeneratedAssetSymbols.swift
